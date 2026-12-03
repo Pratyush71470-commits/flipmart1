@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>FlipMart – Online Shopping</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="splash" role="dialog" aria-label="Special offer">
+  <div class="sp-gift">🎁</div>
+  <div class="sp-tag">★ SPECIAL OFFER ★</div>
+  <div class="sp-off">80% OFF</div>
+  <p class="sp-sub">on mobiles, fashion &amp; home — today only!</p>
+  <div class="sp-code">USE CODE: FLIP100</div>
+  <div class="sp-bar"><i></i></div>
+  <div class="sp-skip">Tap to skip →</div>
+</div>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top">Flip<i>Mart</i><small>Explore <b>Plus ✦</b></small></a>
+    <div class="search"><input type="text" placeholder="Search for products, brands and more"><button aria-label="Search">🔍</button></div>
+    <a class="login" href="#top">Login</a>
+    <a class="link hide" href="#top">Become a Seller</a>
+    <a class="link cart" href="#top">🛒 Cart<b id="count">0</b></a>
+  </div>
+</header>
+
+<nav class="cats"><div>
+  <a class="cat" href="#top"><span>📱</span>Mobiles</a>
+  <a class="cat" href="#top"><span>💻</span>Laptops</a>
+  <a class="cat" href="#fashion"><span>👕</span>Fashion</a>
+  <a class="cat" href="#top"><span>🏠</span>Home</a>
+  <a class="cat" href="#top"><span>📺</span>Appliances</a>
+  <a class="cat" href="#top"><span>🧸</span>Toys</a>
+  <a class="cat" href="#deals"><span>🎧</span>Electronics</a>
+  <a class="cat" href="#top"><span>🛒</span>Grocery</a>
+  <a class="cat" href="#top"><span>✈️</span>Travel</a>
+</div></nav>
+
+<main id="top">
+  <div class="banner"><div class="slides">
+    <div class="slide s1"><div><span class="tag">⚡ LIMITED TIME</span><h2>Big Billion Sale</h2><p>Up to 80% off on mobiles &amp; electronics</p><a class="btn" href="#deals">Shop Now →</a></div><div class="big">📱</div></div>
+    <div class="slide s2"><div><span class="tag">🔥 TRENDING</span><h2>Fashion Fiesta</h2><p>Min 50% off on top brands</p><a class="btn" href="#fashion">Explore →</a></div><div class="big">👗</div></div>
+    <div class="slide s3"><div><span class="tag">🏡 NEW ARRIVALS</span><h2>Home Makeover</h2><p>Furniture &amp; decor starting at ₹299</p><a class="btn" href="#deals">View Deals →</a></div><div class="big">🛋️</div></div>
+  </div></div>
+
+  <div class="perks">
+    <div><span>🚚</span><p style="margin:0">Free Delivery<small>On orders above ₹499</small></p></div>
+    <div><span>🔁</span><p style="margin:0">Easy Returns<small>7-day hassle-free</small></p></div>
+    <div><span>🔒</span><p style="margin:0">Secure Payments<small>100% protected</small></p></div>
+    <div><span>☎️</span><p style="margin:0">24×7 Support<small>We’re always here</small></p></div>
+  </div>
+
+  <section class="box" id="deals">
+    <h3><em>Best of Electronics</em> <a href="#deals">VIEW ALL</a></h3>
+    <div class="grid">
+      <div class="p"><span class="badge">31% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">📱</div><h4>Galaxy Nova 5G</h4><div class="off">Up to 30% off</div><div class="row"><div class="price">₹17,999<s>₹25,999</s></div><span class="rate">4.4 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">29% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">💻</div><h4>UltraBook 14 Laptop</h4><div class="off">From ₹39,990</div><div class="row"><div class="price">₹42,490<s>₹59,990</s></div><span class="rate">4.2 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">63% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">🎧</div><h4>BassPro Headphones</h4><div class="off">Min 60% off</div><div class="row"><div class="price">₹1,299<s>₹3,499</s></div><span class="rate">4.1 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">70% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">⌚</div><h4>FitBand Smartwatch</h4><div class="off">Up to 70% off</div><div class="row"><div class="price">₹1,799<s>₹5,999</s></div><span class="rate">4.0 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">21% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">📷</div><h4>SnapCam Mirrorless</h4><div class="off">Special price</div><div class="row"><div class="price">₹48,999<s>₹62,000</s></div><span class="rate">4.6 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">42% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">📺</div><h4>Vision 43″ Smart TV</h4><div class="off">From ₹18,999</div><div class="row"><div class="price">₹21,499<s>₹36,999</s></div><span class="rate">4.3 ★</span></div><button class="add">Add to Cart</button></div>
+    </div>
+  </section>
+
+  <section class="box" id="fashion">
+    <h3><em>Top Picks in Fashion</em> <a href="#fashion">VIEW ALL</a></h3>
+    <div class="grid">
+      <div class="p"><span class="badge">63% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">👕</div><h4>Cotton T-Shirts</h4><div class="off">Min 50% off</div><div class="row"><div class="price">₹299<s>₹799</s></div><span class="rate">4.3 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">64% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">👟</div><h4>Running Shoes</h4><div class="off">Up to 65% off</div><div class="row"><div class="price">₹899<s>₹2,499</s></div><span class="rate">4.2 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">66% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">👜</div><h4>Leather Handbags</h4><div class="off">From ₹499</div><div class="row"><div class="price">₹649<s>₹1,899</s></div><span class="rate">4.0 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">73% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">🕶️</div><h4>Aviator Sunglasses</h4><div class="off">Min 70% off</div><div class="row"><div class="price">₹349<s>₹1,299</s></div><span class="rate">4.1 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">63% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">👗</div><h4>Women’s Kurtis</h4><div class="off">Under ₹599</div><div class="row"><div class="price">₹449<s>₹1,199</s></div><span class="rate">4.4 ★</span></div><button class="add">Add to Cart</button></div>
+      <div class="p"><span class="badge">75% OFF</span><button class="heart" aria-label="Wishlist">♥</button><div class="img">🎒</div><h4>Laptop Backpacks</h4><div class="off">Up to 75% off</div><div class="row"><div class="price">₹499<s>₹1,999</s></div><span class="rate">4.2 ★</span></div><button class="add">Add to Cart</button></div>
+    </div>
+  </section>
+
+  <div class="promo">
+    <div><h3>Get ₹100 off your first order 🎁</h3><p>Join FlipMart Plus for early access to sales.</p></div>
+    <form onsubmit="return false"><input type="email" placeholder="Enter your email"><button type="button" id="sub">Subscribe</button></form>
+  </div>
+</main>
+
+<footer>
+  <div class="in">
+    <div><h5>ABOUT</h5><a href="#top">Contact Us</a><a href="#top">About Us</a><a href="#top">Careers</a><a href="#top">Press</a></div>
+    <div><h5>HELP</h5><a href="#top">Payments</a><a href="#top">Shipping</a><a href="#top">Cancellation</a><a href="#top">FAQ</a></div>
+    <div><h5>POLICY</h5><a href="#top">Return Policy</a><a href="#top">Terms of Use</a><a href="#top">Security</a><a href="#top">Privacy</a></div>
+    <div><h5>SOCIAL</h5><a href="#top">Facebook</a><a href="#top">Instagram</a><a href="#top">YouTube</a><a href="#top">X</a></div>
+  </div>
+  <div class="copy">© 2026 FlipMart. A demo page built with HTML and CSS only.</div>
+</footer>
+<div class="toast" id="toast"></div>
+
+
+<script src="script.js" defer></script>
+</body>
+</html>
